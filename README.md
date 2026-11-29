@@ -2,6 +2,8 @@
 
 **[Download for Windows x64 (portable ZIP)](https://github.com/JeMaAlNa/cursor-companions/releases/latest/download/CursorCompanions-Compact-Portable-Windows-x64.zip)**
 
+<img width="538" height="413" alt="Cursor Companions Menu" src="https://github.com/user-attachments/assets/b3985841-f54d-4bc3-92cf-0bf0df9ee664" />
+
 Give your mouse pointer a little company. Pick an animated animal, move the pointer to swing it, and lower the pointer to the bottom of the screen to set it down. Bring the pointer back near its face and it can catch the pointer again.
 
 Choose from a Persian cat, Pomeranian, young elephant, snake, frog, fox, raccoon, red panda, rabbit, and otter.
